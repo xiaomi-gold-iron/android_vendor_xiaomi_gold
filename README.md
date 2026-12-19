@@ -1,11 +1,11 @@
-# android_vendor_xiaomi_gold
+# Redmi Note 13 5G/13R Pro/POCO X6 Neo 5G (gold/iron) Vendor Tree
 
-Proprietary files for building LineageOS 24.0 for the Redmi Note 13 5G (`gold`). They are checked out at `vendor/xiaomi/gold`.
+Proprietary files for building RisingOS Revived for the Redmi Note 13 5G/13R Pro/POCO X6 Neo 5G (`gold`/`iron`). They are checked out at `vendor/xiaomi/gold`.
 
 | | |
 | --- | --- |
-| Device tree | [android_device_xiaomi_gold](https://github.com/Star-caorui/android_device_xiaomi_gold) |
-| How to build | [lineageos-gold](https://github.com/Star-caorui/lineageos-gold#building) |
+| Device tree | [android_device_xiaomi_gold](https://github.com/xiaomi-gold-iron/android_device_xiaomi_gold/tree/seventeen) |
+| How to build | [local_manifests](https://github.com/xiaomi-gold-iron/local_manifests/tree/seventeen) |
 
 ## Source
 
@@ -88,4 +88,4 @@ cd -
 
 - [Dhterech](https://github.com/Dhterech/android_device_xiaomi_gold), whose device tree is built on claxten10's [mt6833-devs tree](https://github.com/mt6833-devs/android_device_xiaomi_gold): the list of files, and the first twelve changes after the import, from "Put the per-chip libraries where they are loaded from" to "Clear symbol versions that two blobs ask for and the build cannot give". This repository only writes them down as commits; a few were adjusted later.
 - mt6897-devs' device_xiaomi_duchamp and LineageOS's android_device_xiaomi_rosemary: Dhterech's tree names the first as its source for the KeyMint and camera interface changes, and the second for clearing symbol versions.
-- The later changes were made in [our fork](https://github.com/Star-caorui/android_device_xiaomi_gold) of Dhterech's tree. Where one of them follows another device tree, the commit message here or in the device tree names it.
+- The later changes were made in [our fork](https://github.com/xiaomi-gold-iron/android_device_xiaomi_gold) of Dhterech's tree. Where one of them follows another device tree, the commit message here or in the device tree names it.
